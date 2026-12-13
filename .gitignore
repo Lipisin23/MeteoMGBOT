@@ -1,0 +1,17 @@
+# Rust build artifacts
+backend/target/
+**/target/
+
+# Local private configuration (contains station token, name & city)
+backend/config.json
+
+# Node / Vite artifacts
+frontend/node_modules/
+frontend/dist/
+**/node_modules/
+**/dist/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

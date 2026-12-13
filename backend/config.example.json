@@ -1,0 +1,15 @@
+{
+  "station_token": "YOUR_STATION_TOKEN",
+  "station_name": "My Weather Station",
+  "cloud_host": "https://panel.iotik.ru",
+  "publish_interval_sec": 660,
+  "auto_publish": true,
+  "city_name": "Ваш город",
+  "city_lat": 55.7558,
+  "city_lon": 37.6176,
+  "rp5_url": "https://rp5.ru/",
+  "gismeteo_url": "https://www.gismeteo.ru/",
+  "yandex_url": "https://yandex.ru/pogoda/",
+  "host": "127.0.0.1",
+  "port": 5000
+}
